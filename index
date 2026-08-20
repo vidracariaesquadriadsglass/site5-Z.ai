@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vidraçaria e Esquadrias em Belo Horizonte | Ds Glass Esquadria e Vidraçaria</title>
+    <meta name="description" content="Vidraçaria e Esquadrias em Belo Horizonte. A Ds Glass oferece instalação de vidros temperados, janelas de alumínio, box para banheiro e portas de vidro sob medida. Ligue (31) 99642-8321.">
+    <meta name="keywords" content="vidraçaria belo horizonte, esquadrias de alumínio bh, janela de alumínio com vidro, box de vidro, porta de vidro, ds glass">
+    <meta property="og:title" content="Vidraçaria e Esquadrias em Belo Horizonte | Ds Glass">
+    <meta property="og:description" content="Especialistas em vidraçaria e esquadrias em Belo Horizonte. Atendimento residencial e comercial com vidros sob medida.">
+    <meta property="og:type" content="website">
+    
+    <!-- SLOTS DE RASTREAMENTO (PREENCHA COM SEUS CÓDIGOS) -->
+    <!-- Google Tag Manager (GTM) - HEAD -->
+    <!-- <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-XXXXXXX');</script> -->
+    
+    <!-- Google Analytics 4 (GA4) - HEAD -->
+    <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script> -->
+    <!-- <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-XXXXXXXXXX'); </script> -->
+
+    <!-- Meta Pixel - HEAD -->
+    <!-- <script> !function(f,b,e,v,n,t,s) {if(f.fbq)return;n=f.fbq=function(){n.callMethod? n.callMethod.apply(n,arguments):n.queue.push(arguments)}; if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0'; n.queue=[];t=b.createElement(e);t.async=!0; t.src=v;s=b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t,s)}(window, document,'script', 'https://connect.facebook.net/en_US/fbevents.js'); fbq('init', 'SEU_PIXEL_ID_AQUI'); fbq('track', 'PageView'); </script> -->
+
+    <!-- Microsoft Clarity - HEAD -->
+    <!-- <script type="text/javascript"> (function(c,l,a,r,i,t,y){ c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)}; t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i; y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y); })(window, document, "clarity", "script", "SEU_CLARITY_ID_AQUI"); </script> -->
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Google Tag Manager (GTM) - BODY (Descomente e adicione seu ID) -->
+    <!-- <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript> -->
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">DS <span>GLASS</span></a>
+            <nav class="nav-menu">
+                <a href="index.html">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#contato">Contato</a>
+                <a href="mapa-do-site.html">Mapa do Site</a>
+                <a href="politica-de-privacidade.html">Privacidade</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <p class="hero-subtitle">Ds Glass Esquadria e Vidraçaria</p>
+            <h1 class="hero-title">Vidraçaria e Esquadrias em Belo Horizonte</h1>
+            <p class="hero-desc">Transformamos ambientes com vidros e esquadrias de alta qualidade. Atendemos toda Belo Horizonte e região metropolitana com projetos sob medida, desde a Pampulha até Contagem, garantindo segurança, estética e durabilidade para sua residência ou empresa.</p>
+            <div class="hero-buttons">
+                <a href="#" class="btn-primary hero-cta-wa">Solicitar Orçamento via WhatsApp</a>
+                <a href="tel:+5531996428321" class="btn-secondary">Ligar Agora</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="sobre">
+        <div class="container about-grid">
+            <div class="about-text">
+                <h2 class="section-title">Sobre a Ds Glass</h2>
+                <p>A Ds Glass Esquadria e Vidraçaria nasceu da paixão por entregar soluções precisas em vidro e alumínio para clientes em Belo Horizonte. Com anos de experiência no mercado de construção e acabamento, nossa equipe compreende que cada detalhe faz a diferença em uma obra, seja ela uma residência moderna na Pampulha ou um empreendimento comercial no centro de Belo Horizonte.</p>
+                <p>Nosso compromisso vai muito além da simples venda de materiais. Atuamos como verdadeiros parceiros dos nossos clientes, oferecendo desde a consultoria inicial para a escolha do vidro ideal até a instalação final das esquadrias de alumínio. Sabemos que obras exigem prazos rigorosos e acabamento impecável, e é por isso que mantemos um estoque organizado e profissionais altamente capacitados, prontos para atender Bairros como Sarzedo, Ibirité e Nova Lima com a mesma agilidade e excelência.</p>
+                <p>Escolher a Ds Glass é garantir a tranquilidade de quem contrata um serviço especializado. Utilizamos vidros com certificação de segurança, ferragens de primeira linha e perfis de alumínio que resistem às intempéries típicas do clima de Minas Gerais. Nosso atendimento personalizado garante que você entenda cada etapa do processo, sem surpresas no orçamento ou no prazo de entrega.</p>
+            </div>
+            <div class="about-map">
+                <iframe src="https://www.google.com/maps/embed?pb=!4v1786976221656!6m8!1m7!1stvhoyRTYucqzizxH_3OC3A!2m2!1d-19.85107563127274!2d-43.90531923762609!3f238.26155593009833!4f4.769804109705234!5f0.8228221213774864" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES / SERVIÇOS -->
+    <section class="features" id="servicos">
+        <div class="container">
+            <h2 class="section-title">Nossas Especialidades</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>Esquadrias de Alumínio Sob Medida</h3>
+                    <p>Fabricação e instalação de janelas de correr, maxim-ar e venezianas em alumínio. Projetos precisos para apartamentos em Contagem e casas em Betim, garantindo perfeito encaixe e vedação termoacústica.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Box de Vidro para Banheiro</h3>
+                    <p>Modelos de box até o teto, com portas pivotantes ou de correr. Instalamos vidros temperados com espessura ideal para garantir a segurança da sua família em Sabará, Ribeirão das Neves e toda a região.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Portas e Divisórias de Vidro</h3>
+                    <p>Soluções elegantes para ambientes corporativos e residenciais. Nossas portas de vidro e divisórias em alumínio conferem sofisticação e integram espaços, ideais para escritórios em Belo Horizonte e Caeté.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Vidros de Segurança e Guarda-Corpo</h3>
+                    <p>Instalação de vidros laminados e temperados para fachadas, guarda-corpos de varandas e escadas. Proteja seu patrimônio com materiais que cumprem as normas brasileiras de segurança na região metropolitana de BH.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEO CONTENT -->
+    <section class="seo-section" id="contato">
+        <div class="container">
+            <h2 class="section-title">Vidraçaria em Belo Horizonte: Serviços Completos para Seu Projeto</h2>
+            <div class="seo-content-text">
+                <p>Quando se busca por uma vidraçaria em Belo Horizonte, é fundamental encontrar uma empresa que domine não apenas a instalação, mas todo o processo de fabricação e customização de peças em vidro e alumínio. A Ds Glass se consolidou no mercado de Belo Horizonte exatamente por oferecer esse atendimento completo. Nós entendemos as necessidades específicas da arquitetura local, onde o uso de grandes painéis de vidro e esquadrias de alumínio se tornou indispensável tanto para a valorização estética quanto para o conforto térmico e acústico.</p>
+                
+                <h3>Como Escolher a Vidraçaria Ideal na Região de BH</h3>
+                <p>A escolha de um vidraceiro em Belo Horizonte não deve ser baseada apenas no preço, mas na qualidade dos materiais e no histórico de entregas da empresa. Muitos moradores de bairros como Pampulha e Nova Lima buscam acabamentos de alto padrão, exigindo vidros com baixa emissividade ou laminados acústicos. Nós da Ds Glass trabalhamos com fornecedores de ponta, garantindo que o vidro devidraçaria da sua casa ou comércio suporte variações de temperatura sem trincar, oferecendo isolamento eficiente contra o barulho urbano característico de cidades como Contagem e Ibirité.</p>
+                
+                <h3>A Importância das Esquadrias de Alumínio no Clima de Minas Gerais</h3>
+                <p>As esquadrias de alumínio são a escolha mais inteligente para quem vive em Minas Gerais. Diferente do ferro, o alumínio não enferruja, exigindo apenas limpeza básica para manter seu brilho e funcionalidade por décadas. Nas regiões de Sarzedo, Betim e Ribeirão das Neves, onde as variações de clima podem ser abruptas, as janelas de alumínio com vidro garantem que o ambiente interno permaneça protegido contra chuvas e ventos fortes, evitando infiltrações que comprometem a estrutura do imóvel.</p>
+                
+                <h3>Serviços de Vidraçaria para Residências e Empresas</h3>
+                <p>Nosso portfólio atende desde a substituição de uma simples janela de vidro quebrada até a fornada completa de esquadrias para grandes empreendimentos comerciais em Belo Horizonte. Oferecemos soluções específicas como:</p>
+                <ul>
+                    <li>Fechamento de varandas com vidro tipo basculante ou de correr, maximizando o aproveitamento de espaço.</li>
+                    <li>Instalação de espelhos sob medida, com bordas lapidadas para banheiros e academias em Sabará e Caeté.</li>
+                    <li>Projetos de cobertura de vidro e pergolados para áreas gourmet, unindo o interior ao exterior com segurança.</li>
+                    <li>Manutenção preventiva e corretiva de esquadrias, atuando na troca de borrachas de vedação, roldanas e fechaduras.</li>
+                </ul>
+
+                <p>Se você está construindo, reformando ou precisando apenas trocar um vidro trincado, não comprometa a segurança do seu imóvel. A Ds Glass está pronta para enviar um profissional qualificado até a sua localização, realizar a medição exata e entregar um orçamento justo e transparente. Atendemos de segunda a sexta-feira, das 08:00 às 17:00, levando excelência em vidraçaria e esquadrias para onde você estiver.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h4>Ds Glass Esquadria e Vidraçaria</h4>
+                <p>Especialistas em vidraçaria e esquadrias de alumínio, atendendo Belo Horizonte e toda a região metropolitana com qualidade e precisão.</p>
+            </div>
+            <div>
+                <h4>Contato</h4>
+                <p><strong>Telefone:</strong> (31) 99642-8321</p>
+                <p><strong>Horário:</strong> Atendimento de Segunda a Sexta 08:00 às 11:45 e 13:00 ás 17:00</p>
+            </div>
+            <div>
+                <h4>Links Úteis</h4>
+                <ul>
+                    <li><a href="politica-de-privacidade.html" style="color:#ccc;">Política de Privacidade</a></li>
+                    <li><a href="termos-de-uso.html" style="color:#ccc;">Termos de Uso</a></li>
+                    <li><a href="politica-de-cookies.html" style="color:#ccc;">Política de Cookies</a></li>
+                    <li><a href="mapa-do-site.html" style="color:#ccc;">Mapa do Site</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Ds Glass Esquadria e Vidraçaria. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- BOTÃO WHATSAPP FLUTUANTE (O H1 É PEGO DINAMICAMENTE PELO JS) -->
+    <a href="#" id="whatsapp-float" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contato via WhatsApp"></a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
